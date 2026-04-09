@@ -1,0 +1,43 @@
+/* 1. The Week 6 "Safety Rule" */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #81848b; /* A soft background color */
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* 2. Styling your Card "Box" */
+.card {
+  background-color: rgba(212, 209, 209, 0.671);
+  width: 320px;
+  
+  /* CRITICAL BOX MODEL PROPERTIES */
+  border: 4px solid rgb(37, 31, 31);   /* The Border (Box edge) */
+  padding: 25px;            /* The Padding (Inside space) */
+  margin: 20px;             /* The Margin (Outside space) */
+  
+  text-align: center;
+  border-radius: 15px;      /* Makes the corners look smooth */
+}
+
+/* 3. Spacing the text */
+h1 {
+  margin-bottom: 15px;      /* Margin practice */
+  color: #020814;
+}
+
+.card-info {
+  margin-bottom: 10px;      /* Margin practice */
+  color: #555;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
